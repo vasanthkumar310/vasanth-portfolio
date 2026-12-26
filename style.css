@@ -171,3 +171,20 @@ footer {
         padding: 55px 7%;
     }
 }
+
+.resume-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    margin-top: 20px;
+    background: #b6ff00;
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.resume-btn:hover {
+    background: #fff;
+    transform: translateY(-3px);
+}
